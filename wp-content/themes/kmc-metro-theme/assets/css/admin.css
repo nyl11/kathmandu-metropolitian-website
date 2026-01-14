@@ -1,0 +1,145 @@
+/**
+ * Admin Styles - KMC Metro Theme
+ *
+ * @package KMC_Metro_Theme
+ */
+
+/* Theme Options Page */
+.wrap h1 {
+    margin-bottom: 20px;
+}
+
+.form-table th {
+    width: 250px;
+    padding: 20px 10px 20px 0;
+}
+
+.form-table td {
+    padding: 15px 10px;
+}
+
+.form-table input[type="text"],
+.form-table input[type="url"],
+.form-table input[type="email"],
+.form-table textarea {
+    width: 100%;
+    max-width: 500px;
+}
+
+.form-table textarea {
+    min-height: 100px;
+}
+
+/* Meta Box Styles */
+.kmc-meta-box .form-table {
+    margin-top: 0;
+}
+
+.kmc-meta-box .form-table th {
+    width: 200px;
+}
+
+/* Color Picker */
+.kmc-color-picker {
+    vertical-align: middle;
+}
+
+/* Upload Button */
+.kmc-upload-btn {
+    margin-left: 10px !important;
+}
+
+/* Notice Priority Colors */
+.column-priority .urgent {
+    background: #dc2626;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+.column-priority .important {
+    background: #f97316;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+.column-priority .normal {
+    background: #6b7280;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+/* Dashboard Widget */
+.kmc-dashboard-widget h3 {
+    margin-top: 0;
+}
+
+.kmc-dashboard-widget ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.kmc-dashboard-widget li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.kmc-dashboard-widget li:last-child {
+    border-bottom: none;
+}
+
+/* Settings Sections */
+.settings-section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.settings-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Tabs */
+.kmc-admin-tabs {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ccd0d4;
+}
+
+.kmc-admin-tabs a {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-bottom: none;
+    margin-bottom: -1px;
+    background: #f1f1f1;
+}
+
+.kmc-admin-tabs a.active {
+    background: #fff;
+    border-color: #ccd0d4;
+}
+
+/* Responsive Admin */
+@media screen and (max-width: 782px) {
+    .form-table th {
+        width: auto;
+        display: block;
+        padding-bottom: 5px;
+    }
+    
+    .form-table td {
+        display: block;
+        padding-top: 5px;
+    }
+}
